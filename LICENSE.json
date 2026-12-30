@@ -1,7 +1,7 @@
 {
   "id": "AS45-49F5D52A127AB0906B96",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Менеджер развития клиентской базы",
   "agent": "avto-retention-manager",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "c221a819f4cdb26f0264518d14578374018b532335d286e30d9dfa4b48589a51"
+  "licensee": "public",
+  "terms_sha256": "c399f1179ad2c3054bdb46a69617678c78bcc09ab3880cd6c11a7900a7c8a1ed",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
